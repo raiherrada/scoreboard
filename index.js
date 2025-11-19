@@ -1,41 +1,26 @@
-countHome = 0
-countGuest = 0
-let homeEl = document.getElementById("home-el")
-let guestEl = document.getElementById("guest-el")
+/* Variables para almacenar puntajes */
 
-function btnHomeOne(){
-    countHome += 1
-    homeEl.textContent = countHome
+let homeScore = 0;
+let guestScore = 0;
+
+/* Elementos del DOM */
+
+let homeScoreDisplay = document.getElementById("home-score")
+let guestScoreDisplay = document.getElementById("guest-score")
+
+function increaseHomeScore(points){
+    homeScore += points;
+    homeScoreDisplay.textContent = homeScore;
 }
 
-function btnHomeTwo(){
-    countHome += 2
-    homeEl.textContent = countHome
+function increaseGuestScore(points) {
+    guestScore += points;
+    guestScoreDisplay.textContent = guestScore;
 }
 
-function btnHomeThree(){
-    countHome += 3
-    homeEl.textContent = countHome
-}
-
-function btnGuestOne(){
-    countGuest += 1
-    guestEl.textContent = countGuest
-}
-
-function btnGuestTwo(){
-    countGuest += 2
-    guestEl.textContent = countGuest
-}
-
-function btnGuestThree(){
-    countGuest += 3
-    guestEl.textContent = countGuest
-}
-
-function resetGame(){
-    countGuest = 0
-    countHome = 0
-    guestEl.textContent = 0
-    homeEl.textContent = 0
+function resetScoreboard(){
+    homeScore = 0;
+    guestScore = 0;
+    homeScoreDisplay.textContent = homeScore;
+    guestScoreDisplay.textContent = guestScore;
 }
